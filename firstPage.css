@@ -52,11 +52,21 @@ body.hovered {
 }
 
 .watermark {
-    opacity: 0.5;
-    color: rgb(238, 203, 203);
     position: fixed;
-    top: 95%;
-    left: 47%;
+    left: 50%;
+    bottom: 0.75rem;
+    transform: translateX(-50%);
+    opacity: 0.9;
+    color: #ffffff;
+    background: rgba(0, 0, 0, 0.35);
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-shadow: 0 0 8px rgba(0, 0, 0, 0.35);
+    z-index: 9999;
+    pointer-events: none;
 }
 
 a{
